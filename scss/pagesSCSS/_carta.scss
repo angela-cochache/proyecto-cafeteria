@@ -1,0 +1,87 @@
+@use "../partials/variables" as*;
+
+/**********estilos de seccion carta**********/
+
+/*****seccion logo*****/
+header {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+
+    .logo {
+        width: 10rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav {
+        width: 100vw;
+        margin: 0%;
+
+        ul {
+            list-style: none;
+            display: flex;
+            justify-content: space-evenly;
+        }
+    }
+}
+
+/*****seccion productos*****/
+main {
+    .titulocarta-elegante {
+        display: flex;
+        justify-content: center;
+        font-family: Mulish, sans-serif;
+    }
+
+    .contenedor--products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+        gap: 2rem 0rem;
+        justify-items: center;
+        padding: 2rem 0rem;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+        transition: transform 0.4s, box-shadow 0.2s;
+
+        .contenedor-productos {
+            width: 14rem;
+            background-color: $rosaViejo;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 1rem;
+
+            img {
+                @include img-card;
+                /*width: 12rem;*/
+            }
+
+            figcaption {
+                .descripcion-bebida {
+                    text-align: center;
+                    list-style: none;
+                }
+            }
+
+            .contenedor-productos .item-bebida-2 img {
+                @include img-card;
+            }
+
+            .contenedor-productos .item-bebida-3 img {
+                @include img-card;
+            }
+
+            .contenedor-productos .item-bebida-4 img {
+                @include img-card;
+            }
+        }
+
+        .contenedor-productos:hover {
+            transform: translateY(-5px);
+            box-shadow: 10px 10px 16px rgba(0, 0, 0, 0.2);
+        }
+    }
+}

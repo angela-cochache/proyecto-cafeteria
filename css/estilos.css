@@ -1,0 +1,331 @@
+/*seccion de estilos generales*/
+/* font */
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+/* color palette
+#F8EDE3 crema
+#DFD3C3 beige
+#D0B8A8 rosa viejo
+#8D493A terracota
+*/
+/* font-family: "Mulish", sans-serif */
+/* font-family: "Mulish", sans-serif */
+body {
+  font-family: "Mulish", sans-serif;
+  background-color: #DFD3C3;
+}
+body main {
+  background-color: #DFD3C3;
+}
+body p {
+  color: #000000;
+  text-align: center;
+  font-family: "Mulish", sans-serif;
+}
+
+/*****estilos de index (seccion nosotros)*****/
+/*seccion banner*/
+header img {
+  width: 100%;
+  gap: 20rem;
+}
+header .nav {
+  background-color: #8D493A;
+  padding: 0.1rem;
+  gap: 20rem;
+}
+header .nav ul {
+  list-style: none;
+}
+header .nav ul a {
+  color: black;
+  text-decoration: none;
+}
+
+/*****seccion de presentacion*****/
+main .contenedor-presentacion {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+main .contenedor-presentacion .presentacion-fachada {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+main .contenedor-presentacion .presentacion-fachada img {
+  width: 30rem;
+}
+main .contenedor-presentacion .presentacion-texto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  color: black;
+  text-align: right;
+  font-family: "Mulish", sans-serif;
+  width: 20vw;
+  padding: 0rem 10rem;
+}
+
+/*****seccion footer*****/
+footer {
+  background-color: #8D493A;
+}
+footer .pie-pagina {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  text-align: center;
+  font-family: "Mulish", sans-serif;
+  height: 2.5rem;
+  width: 100vw;
+  margin: 0%;
+}
+
+/**********estilos de seccion carta**********/
+/*****seccion logo*****/
+header {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  justify-content: center;
+  align-items: center;
+}
+header .logo {
+  width: 10rem;
+  align-items: center;
+  justify-content: center;
+}
+header .nav {
+  width: 100vw;
+  margin: 0%;
+}
+header .nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+/*****seccion productos*****/
+main .titulocarta-elegante {
+  display: flex;
+  justify-content: center;
+  font-family: Mulish, sans-serif;
+}
+main .contenedor--products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  gap: 2rem 0rem;
+  justify-items: center;
+  padding: 2rem 0rem;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.4s, box-shadow 0.2s;
+}
+main .contenedor--products .contenedor-productos {
+  width: 14rem;
+  background-color: #D0B8A8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+}
+main .contenedor--products .contenedor-productos img {
+  width: 12rem;
+  /*width: 12rem;*/
+}
+main .contenedor--products .contenedor-productos figcaption .descripcion-bebida {
+  text-align: center;
+  list-style: none;
+}
+main .contenedor--products .contenedor-productos .contenedor-productos .item-bebida-2 img {
+  width: 12rem;
+}
+main .contenedor--products .contenedor-productos .contenedor-productos .item-bebida-3 img {
+  width: 12rem;
+}
+main .contenedor--products .contenedor-productos .contenedor-productos .item-bebida-4 img {
+  width: 12rem;
+}
+main .contenedor--products .contenedor-productos:hover {
+  transform: translateY(-5px);
+  box-shadow: 10px 10px 16px rgba(0, 0, 0, 0.2);
+}
+
+/**********estilos de seccion ubicacion**********/
+main .contenedor-mapa {
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem;
+}
+main .contenedor-mapa .maps {
+  width: 50%;
+  justify-items: center;
+}
+main .contenedor-mapa .maps iframe {
+  display: flex;
+  justify-content: center;
+}
+main .contenedor-mapa .ubicacion-txt {
+  text-align: center;
+  padding: 2rem 0rem 0rem 0rem;
+  width: 50%;
+}
+main .contenedor-mapa .ubicacion-txt p {
+  text-align: center;
+  /*padding: 0rem 2rem 0rem 0rem;*/
+}
+
+/*seccion de media queries para index (nosotros)*/
+@media (max-width: 480px) {
+  * {
+    margin: 0%;
+    padding: 0%;
+  }
+  header img {
+    width: 100%;
+    gap: 20rem;
+  }
+  main .contenedor-presentacion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+    align-items: center;
+    gap: 2rem;
+  }
+  main .contenedor-presentacion .presentacion-fachada {
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+  }
+  main .contenedor-presentacion .presentacion-fachada img {
+    width: 15rem;
+  }
+  main .contenedor-presentacion .presentacion-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: black;
+    font-family: "Mulish", sans-serif;
+    width: 250px;
+    padding: 0px;
+  }
+  main .contenedor-presentacion .presentacion-texto h1 {
+    font-size: 16px;
+    text-align: center;
+  }
+  main .contenedor-presentacion .presentacion-texto p {
+    font-size: 12px;
+  }
+}
+/*seccion de media queries para carta*/
+@media (max-width: 480px) {
+  header .logo {
+    width: 5rem;
+    align-items: center;
+    justify-content: center;
+  }
+  header .nav {
+    width: 100vw;
+    height: 1.5rem;
+    margin: 0%;
+    font-size: 12px;
+    padding: 6px 0px 0px 0px;
+  }
+  header .nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+  }
+  main .titulocarta-elegante {
+    display: flex;
+    justify-content: center;
+    font-family: Mulish, sans-serif;
+    font-size: 16px;
+    padding: 1rem 0rem 0rem 0rem;
+  }
+  main .contenedor--products {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+  }
+  main .contenedor--products .contenedor-productos {
+    width: 5rem;
+    background-color: #D0B8A8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+  }
+  main .contenedor--products .contenedor-productos img {
+    width: 5rem;
+  }
+  main .contenedor--products .contenedor-productos figcaption .nombre-bebida {
+    font-size: 12px;
+  }
+  main .contenedor--products .contenedor-productos figcaption .descripcion-bebida {
+    text-align: center;
+    list-style: none;
+    font-size: 10px;
+  }
+  main .contenedor--products .contenedor-productos .item-bebida-2 img {
+    width: 5rem;
+  }
+  main .contenedor--products .contenedor-productos .item-bebida-3 img {
+    width: 5rem;
+  }
+  main .contenedor--products .contenedor-productos .item-bebida-4 img {
+    width: 5rem;
+  }
+  footer .pie-pagina {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    font-family: "Mulish", sans-serif;
+    height: 1.5rem;
+    width: 98vw;
+    margin: 0%;
+    padding: 0px;
+    font-size: 10px;
+  }
+}
+/*seccion de media queries para contacto*/
+@media (max-width: 480px) {
+  main .contenedor-mapa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+  }
+  main .contenedor-mapa .maps {
+    justify-items: center;
+  }
+  main .contenedor-mapa .maps iframe {
+    display: flex;
+    justify-content: center;
+  }
+  main .contenedor-mapa .ubicacion-txt {
+    text-align: center;
+    padding: 2rem 0rem 0rem 0rem;
+    width: 50%;
+  }
+  main .contenedor-mapa .ubicacion-txt h1 {
+    font-size: 16px;
+    padding: 0rem 0rem 0.8rem 0rem;
+  }
+  main .contenedor-mapa .ubicacion-txt h2 {
+    font-size: 16px;
+    padding: 0.8rem;
+  }
+  main .contenedor-mapa .ubicacion-txt p {
+    font-size: 12px;
+  }
+}
+
+/*# sourceMappingURL=estilos.css.map */

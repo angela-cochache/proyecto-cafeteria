@@ -1,0 +1,42 @@
+/*seccion de media queries para contacto*/
+
+@media (max-width: 480px) {
+    main {
+        .contenedor-mapa {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+
+            .maps {
+                justify-items: center;
+
+                iframe {
+                    display: flex;
+                    justify-content: center;
+                }
+            }
+
+            .ubicacion-txt {
+                text-align: center;
+                padding: 2rem 0rem 0rem 0rem;
+                width: 50%;
+
+                h1 {
+                    font-size: 16px;
+                    padding: 0rem 0rem 0.8rem 0rem;
+                }
+
+                h2 {
+                    font-size: 16px;
+                    padding: 0.8rem;
+                }
+
+                p {
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}

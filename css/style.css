@@ -16,7 +16,7 @@
 
 
 /******************************************** estilos generales **************************************/
-
+/*listo*/
 main {
     background-color: #DFD3C3;
 }
@@ -34,14 +34,14 @@ p {
 }
 
 /******************************************* seccion banner *******************************************/
-
+/*listo*/
 header img {
     width: 100%;
     gap: 20rem;
 }
 
 /************************************* seccion barra de navegacion *************************************/
-
+/*listo*/
 .nav {
     background-color: #8D493A;
     padding: 0.1rem;
@@ -58,7 +58,7 @@ header a {
 }
 
 /*************************************** seccion de presentacion ***************************************/
-
+/*listo*/
 .contenedor-presentacion {
     display: flex;
     justify-content: center;
@@ -90,7 +90,7 @@ header a {
 
 
 /**********************************seccion footer**********************************/
-
+/*listo*/
 footer {
     background-color: #8D493A;
 }
@@ -184,7 +184,7 @@ nav ul {
 
 
 /*********************** 2da OPCION CON GRID ***********************/
-
+/*listo*/
 .titulocarta-elegante {
     display: flex;
     justify-content: center;
@@ -213,7 +213,7 @@ nav ul {
     text-align: center;
     list-style: none;
 }
-
+/**********/
 .contenedor-productos img {
     width: 12rem;
 }
@@ -231,7 +231,7 @@ nav ul {
 }
 
 /******************************* seccion ubicacion *******************************/
-
+/*listo*/
 .contenedor-mapa {
     display: flex;
     justify-content: space-around;
@@ -265,8 +265,8 @@ nav ul {
 
 
 /******************************** media queries para nosotros ********************************/
-
-@media (max-width: 320px) {
+/*listo*/
+@media (max-width: 480px) {
     * {
         margin: 0%;
         padding: 0%;
@@ -325,8 +325,8 @@ nav ul {
 }
 
 /********************************** media queries para carta **********************************/
-
-@media (max-width: 320px) {
+/*listo*/
+@media (max-width: 480px) {
 
     .logo {
         width: 5rem;
@@ -414,7 +414,7 @@ nav ul {
 
 /******************************* media queries para ubicacion *******************************/
 
-@media (max-width: 320px) {
+@media (max-width: 480px) {
     .contenedor-mapa {
         display: flex;
         flex-direction: column;

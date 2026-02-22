@@ -1,0 +1,56 @@
+/*seccion de media queries para index (nosotros)*/
+
+@media (max-width: 480px) {
+    * {
+        margin: 0%;
+        padding: 0%;
+    }
+
+    header {
+        img {
+            width: 100%;
+            gap: 20rem;
+        }
+    }
+
+    main {
+        .contenedor-presentacion {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2rem;
+            align-items: center;
+            gap: 2rem;
+
+            .presentacion-fachada {
+                width: 50vw;
+                display: flex;
+                justify-content: center;
+
+                img {
+                    width: 15rem;
+                }
+            }
+
+            .presentacion-texto {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                color: black;
+                font-family: "Mulish", sans-serif;
+                width: 250px;
+                padding: 0px;
+
+                h1 {
+                    font-size: 16px;
+                    text-align: center;
+                }
+
+                p {
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}

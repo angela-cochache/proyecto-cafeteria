@@ -1,0 +1,22 @@
+//variables 
+
+
+/* color palette
+#F8EDE3 crema
+#DFD3C3 beige
+#D0B8A8 rosa viejo
+#8D493A terracota
+*/
+
+/* font-family: "Mulish", sans-serif */
+
+$crema: #F8EDE3;
+$beige: #DFD3C3;
+$rosaViejo: #D0B8A8;
+$terracota: #8D493A;
+$negro: #000000;
+$font: "Mulish", sans-serif;
+
+@mixin img-card {
+    width: 12rem;
+}

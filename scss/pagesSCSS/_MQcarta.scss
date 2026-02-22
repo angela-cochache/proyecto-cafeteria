@@ -1,0 +1,100 @@
+/*seccion de media queries para carta*/
+
+@media (max-width: 480px) {
+    header {
+        .logo {
+            width: 5rem;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav {
+            width: 100vw;
+            height: 1.5rem;
+            margin: 0%;
+            font-size: 12px;
+            padding: 6px 0px 0px 0px;
+
+            ul {
+                list-style: none;
+                display: flex;
+                justify-content: space-evenly;
+            }
+        }
+    }
+
+    main {
+        .titulocarta-elegante {
+            display: flex;
+            justify-content: center;
+            font-family: Mulish, sans-serif;
+            font-size: 16px;
+            padding: 1rem 0rem 0rem 0rem;
+        }
+
+        .contenedor--products {
+            display: grid;
+            grid-template-columns: 2fr 2fr;
+
+            .contenedor-productos {
+                width: 5rem;
+                background-color: #D0B8A8;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 1rem;
+
+                img {
+                    width: 5rem;
+                }
+
+                figcaption {
+                    .nombre-bebida {
+                        font-size: 12px;
+                    }
+
+                    .descripcion-bebida {
+                        text-align: center;
+                        list-style: none;
+                        font-size: 10px;
+                    }
+                }
+
+                .item-bebida-2 {
+                    img {
+                        width: 5rem;
+                    }
+                }
+
+                .item-bebida-3 {
+                    img {
+                        width: 5rem;
+                    }
+                }
+
+                .item-bebida-4 {
+                    img {
+                        width: 5rem;
+                    }
+                }
+            }
+        }
+    }
+
+    footer {
+        .pie-pagina {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            text-align: center;
+            font-family: "Mulish", sans-serif;
+            height: 1.5rem;
+            width: 98vw;
+            margin: 0%;
+            padding: 0px;
+            font-size: 10px;
+        }
+    }
+}

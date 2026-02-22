@@ -1,0 +1,32 @@
+@use "../partials/variables" as*;
+
+/**********estilos de seccion ubicacion**********/
+
+main {
+    .contenedor-mapa {
+        display: flex;
+        justify-content: space-around;
+        padding: 2rem;
+
+        .maps {
+            width: 50%;
+            justify-items: center;
+
+            iframe {
+                display: flex;
+                justify-content: center;
+            }
+        }
+
+        .ubicacion-txt {
+            text-align: center;
+            padding: 2rem 0rem 0rem 0rem;
+            width: 50%;
+
+            p {
+                text-align: center;
+                /*padding: 0rem 2rem 0rem 0rem;*/
+            }
+        }
+    }
+}

@@ -1,0 +1,74 @@
+@use "../partials/variables" as*;
+
+/*****estilos de index (seccion nosotros)*****/
+
+/*seccion banner*/
+header {
+    img {
+        width: 100%;
+        gap: 20rem;
+    }
+
+    .nav {
+        background-color: $terracota;
+        padding: 0.1rem;
+        gap: 20rem;
+
+        ul {
+            list-style: none;
+
+            a {
+                color: black;
+                text-decoration: none;
+            }
+        }
+    }
+}
+
+/*****seccion de presentacion*****/
+main {
+    .contenedor-presentacion {
+        display: flex;
+        justify-content: center;
+        padding: 2rem;
+
+        .presentacion-fachada {
+            width: 50%;
+            display: flex;
+            justify-content: center;
+
+            img {
+                width: 30rem;
+            }
+        }
+
+        .presentacion-texto {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            color: black;
+            text-align: right;
+            font-family: "Mulish", sans-serif;
+            width: 20vw;
+            padding: 0rem 10rem;
+        }
+    }
+}
+
+/*****seccion footer*****/
+footer {
+    background-color: $terracota;
+
+    .pie-pagina {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: black;
+        text-align: center;
+        font-family: "Mulish", sans-serif;
+        height: 2.5rem;
+        width: 100vw;
+        margin: 0%;
+    }
+}
