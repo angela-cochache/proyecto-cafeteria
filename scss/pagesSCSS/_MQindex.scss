@@ -43,12 +43,119 @@
                 padding: 0px;
 
                 h1 {
-                    font-size: 16px;
+                    font-size: 28px;
                     text-align: center;
                 }
 
                 p {
-                    font-size: 12px;
+                    font-size: 14px;
+                }
+            }
+        }
+
+        .seccion--resenias {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            width: 80%;
+            height: auto;
+
+            .Resenias {
+                background-color: blu;
+                font-size: 28px;
+            }
+
+            .cards--section {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                height: auto;
+
+                .card--section {
+                    width: 80%;
+
+                    p{
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+
+/*****media tablet*****/
+@media (min-width: 481px) and (max-width: 768px) {
+    header {
+        img {
+            width: 100%;
+        }
+
+        .nav {
+            width: 100%;
+            height: 2.5rem;
+            padding: 0%;
+
+
+            ul {
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+            }
+        }
+    }
+
+    main {
+        .contenedor-presentacion {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            padding: 0%;
+
+            .presentacion-fachada{
+                padding: 2rem 0rem 2rem 0rem;
+
+                img{
+                    width: 100%;
+                }
+            }
+
+            .presentacion-texto{
+                width: 60%;
+                padding: 0%;
+                text-align: center;
+
+                p{
+                    text-align: center;
+                }
+            }
+        }
+
+        .seccion--resenias {
+            display: flex;
+            flex-direction: column;
+            width: 98%;
+            height: auto;
+
+            .Resenias {
+                background-color: blu;
+            }
+
+            .cards--section {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                height: auto;
+
+                .card--section {
+                    width: 80%;
+                    height: auto;
                 }
             }
         }

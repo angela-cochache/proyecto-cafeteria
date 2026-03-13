@@ -21,21 +21,93 @@
             .ubicacion-txt {
                 text-align: center;
                 padding: 2rem 0rem 0rem 0rem;
-                width: 50%;
+                width: 70%;
 
                 h1 {
-                    font-size: 16px;
+                    font-size: 26px;
                     padding: 0rem 0rem 0.8rem 0rem;
                 }
 
                 h2 {
-                    font-size: 16px;
+                    font-size: 26px;
                     padding: 0.8rem;
                 }
 
                 p {
-                    font-size: 12px;
+                    font-size: 16px;
                 }
+            }
+        }
+
+        .seccion--formulario {
+            display: flex;
+            align-content: center;
+            width: 98%;
+            justify-items: center;
+            justify-content: center;
+
+            .formulario-catering {
+                width: 80%;
+            }
+        }
+    }
+
+    footer{
+        .pie-pagina{
+            font-size: 14px;
+        }
+    }
+}
+
+/*****media tablet*****/
+@media (min-width: 481px) and (max-width: 768px) {
+    main {
+        .contenedor-mapa {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+
+            .maps {
+                justify-items: center;
+
+                iframe {
+                    display: flex;
+                    justify-content: center;
+                }
+            }
+
+            .ubicacion-txt {
+                text-align: center;
+                padding: 2rem 0rem 0rem 0rem;
+                width: 50%;
+
+                h1 {
+                    font-size: 30px;
+                    padding: 0rem 0rem 0.8rem 0rem;
+                }
+
+                h2 {
+                    font-size: 30px;
+                    padding: 0.8rem;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+        }
+
+        .seccion--formulario {
+            display: flex;
+            align-content: center;
+            width: 98%;
+            justify-items: center;
+            justify-content: center;
+
+            .formulario-catering {
+                width: 80%;
             }
         }
     }

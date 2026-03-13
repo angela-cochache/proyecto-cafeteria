@@ -23,10 +23,86 @@ main {
             padding: 2rem 0rem 0rem 0rem;
             width: 50%;
 
+            .titulo-principal {
+                padding: 2rem;
+            }
+
+            .titulo-secundario{
+                padding: 2rem 0rem 2rem 0rem;
+            }
+
             p {
                 text-align: center;
                 /*padding: 0rem 2rem 0rem 0rem;*/
             }
         }
+    }
+
+    .seccion--formulario {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 35rem;
+        background-color: $beige;
+        margin: 1rem 0rem 1rem 0rem;
+        gap: 2rem;
+
+        h2 {
+            text-align: center;
+            font-size: 32px;
+        }
+
+        .formulario-catering {
+            width: 60rem;
+            padding: 1rem;
+            background: $rosaViejo;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+
+            .fila {
+                display: flex;
+                gap: 1rem;
+            }
+
+            input,
+            textarea {
+                width: 100%;
+                padding: 12px;
+                margin-top: 10px;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+                font-size: 14px;
+                font-family: inherit;
+                box-sizing: border-box;
+                background-color: #dccfc7;
+            }
+
+            textarea {
+                height: 120px;
+                resize: none;
+            }
+
+            button {
+                display: flex;
+                margin: auto;
+                margin-top: 15px;
+                padding: 12px 35px;
+                border: none;
+                border-radius: 25px;
+                background: #7a2d2d;
+                color: white;
+                font-size: 16px;
+                width: 10rem;
+                text-align: center;
+                justify-content: center;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background: #5e2222;
+            }
+        }
+
     }
 }
